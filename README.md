@@ -20,7 +20,7 @@ AiR Lab에서 학부연구생 진행중입니다.
 
 ## [MotorDiagnosis — Bind Edge AI](https://github.com/ckdudwns/MotorDiagnosis)
 
-<sub>2026년 여름 ~ 진행 중</sub>
+<sub>2026년 여름 ~ 2026년 2학기</sub>
 
 도서·섬 지역의 모터·펌프 등 회전설비에서 진동·음향 데이터를 수집하고, 설비 상태를 모니터링하며 이상 후보를 확인하는 PoC/MVP 프로젝트입니다.
 
