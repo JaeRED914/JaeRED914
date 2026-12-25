@@ -64,7 +64,8 @@ AI 기반 와이파이 장애 진단 및 대응 지원 시스템입니다.
 - 동국대학교 동아리 Farm System Union 단기 프로젝트
 
 
-
+# blog
+https://jaered914.github.io/blog/index.html
 
 # 👌 연락처
 
