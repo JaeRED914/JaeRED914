@@ -1,5 +1,5 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=%20&fontSize=90)\
-[🌐 Read in English](https://github.com/JaeRED914/JaeRED914/blob/main/README.en.md)\
+[🌐 Read in English](https://github.com/JaeRED914/JaeRED914/blob/main/README.en.md)
 
 개인 site : [https://jaered914.github.io/](https://jaered914.github.io/)   \
 개인 blog : [https://jaered914.github.io/blog/index.html](https://jaered914.github.io/blog/index.html)
