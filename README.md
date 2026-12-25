@@ -7,7 +7,7 @@
 서울 동국대학교에서 컴퓨터공학을 공부하고 있는 JaeHong입니다. \
 3D Vision에 관심이 있으며,  \
 AiR Lab에서 학부연구생 진행중입니다.
-
+개인 site : jaered914.github.io/
 
 # 📍 자기소개
 
