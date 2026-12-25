@@ -1,5 +1,8 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=%20&fontSize=90)\
-[🌐 Read in English](https://github.com/JaeRED914/JaeRED914/blob/main/README.en.md)
+[🌐 Read in English](https://github.com/JaeRED914/JaeRED914/blob/main/README.en.md)\
+
+개인 site : [https://jaered914.github.io/](https://jaered914.github.io/)   \
+개인 blog : [https://jaered914.github.io/blog/index.html](https://jaered914.github.io/blog/index.html)
 
 
 # 👋 안녕하세요
@@ -7,8 +10,6 @@
 서울 동국대학교에서 컴퓨터공학을 공부하고 있는 JaeHong입니다. \
 3D Vision에 관심이 있으며,  \
 AiR Lab에서 학부연구생 진행중입니다. \
-개인 site : [https://jaered914.github.io/](https://jaered914.github.io/)   \
-개인 blog : [https://jaered914.github.io/blog/index.html](https://jaered914.github.io/blog/index.html)
 
 # 📍 자기소개
 
